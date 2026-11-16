@@ -83,6 +83,7 @@ dependencies {
 
     // Corrutinas (Para llamadas asíncronas)
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    implementation(libs.androidx.activity)
 
     // Testing (Opcional)
     testImplementation("junit:junit:4.13.2")

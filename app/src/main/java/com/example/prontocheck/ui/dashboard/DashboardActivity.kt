@@ -12,6 +12,7 @@ import com.example.prontocheck.di.AppDependencies
 import com.example.prontocheck.ui.GestionPersonalActivity
 import com.example.prontocheck.ui.gestionUbicaciones.GestionUbicacionesActivity
 import com.example.prontocheck.ui.login.LoginActivity
+import com.example.prontocheck.ui.acerca.AcercaDeActivity
 
 class DashboardActivity : AppCompatActivity() {
 
@@ -123,6 +124,17 @@ class DashboardActivity : AppCompatActivity() {
 
             startActivity(intent)
         }
+
+
+        // Acerca de ProntoCheck
+        binding.btnAcercaDe.setOnClickListener {
+            val intent = Intent(
+                this,
+                AcercaDeActivity::class.java
+            )
+            startActivity(intent)
+        }
+
 
         // Cerrar sesión
         binding.btnCerrarSesion.setOnClickListener {

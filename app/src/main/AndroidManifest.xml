@@ -2,15 +2,16 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     package="com.example.prontocheck">
-
     <!-- Permisos (están correctos) -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
-    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
 
-    <uses-feature android:name="android.hardware.camera" android:required="true"/>
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
 
     <application
         android:allowBackup="true"
@@ -22,31 +23,45 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ProntoCheck"
         tools:targetApi="31">
-
+        <activity
+            android:name=".ui.acerca.AcercaDeActivity"
+            android:exported="false" />
         <!-- Login -->
         <activity
             android:name=".ui.login.LoginActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <activity android:name=".ui.dashboard.DashboardActivity" android:exported="false" />
-        <activity android:name=".ui.AltaEmpleado.AltaEmpleadoActivity" android:windowSoftInputMode="adjustResize" android:exported="false" />
-        <activity android:name=".ui.GestionPersonalActivity" android:exported="false" />
-        <activity android:name=".ui.EditarEmpleadoActivity" android:screenOrientation="portrait" android:exported="false"/>
-        <activity android:name=".ui.reporte.ReporteActivity" android:screenOrientation="portrait" android:exported="false"/>
-
-        <!-- AGREGAR ESTA LÍNEA PARA LAS GEOCERCAS -->
+        <activity
+            android:name=".ui.dashboard.DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AltaEmpleado.AltaEmpleadoActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.GestionPersonalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.EditarEmpleadoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.reporte.ReporteActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- AGREGAR ESTA LÍNEA PARA LAS GEOCERCAS -->
         <activity
             android:name=".ui.gestionUbicaciones.GestionUbicacionesActivity"
-            android:screenOrientation="portrait"
-            android:exported="false"/>
-
-
-        <activity android:name=".RelojActivity" android:screenOrientation="portrait" android:exported="false" />
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RelojActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
 
         <provider
             android:name="androidx.core.content.FileProvider"
@@ -55,37 +70,31 @@
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
-                android:resource="@xml/file_paths"/>
+                android:resource="@xml/file_paths" />
         </provider>
 
         <activity
             android:name=".ui.Incidencias.IncidenciasActivity"
             android:exported="false" />
-
         <activity
             android:name=".ui.Formatos.FormatosActivity"
-            android:screenOrientation="portrait"
-            android:exported="false" />
-
+            android:exported="false"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".ui.Formatos.TurnosActivity"
-            android:screenOrientation="portrait"
-            android:exported="false" />
-
+            android:exported="false"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".ui.cuadrante.CuadranteActivity"
-            android:screenOrientation="portrait"
-            android:exported="false" />
-
+            android:exported="false"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".ui.productos.InventarioActivity"
-            android:screenOrientation="portrait"
-            android:exported="false" />
-
+            android:exported="false"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".ui.detalles.DetalleEmpleadoActivity"
             android:exported="false" />
-
-
     </application>
+
 </manifest>

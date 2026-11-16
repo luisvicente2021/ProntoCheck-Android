@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="ProntoCheck"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Versión 1.0 - En desarrollo"
+            android:textSize="14sp"
+            android:textColor="#E67E22"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="ProntoCheck es una aplicación de control de asistencia de personal mediante reconocimiento facial y validación de ubicación."
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Esta aplicación se encuentra en fase de desarrollo y pruebas. Algunas funciones pueden presentar cambios o mejoras."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Desarrollado por"
+            android:textSize="14sp"
+            android:textColor="#666666"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="VR Tecnologías"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Desarrollo de software, aplicaciones móviles y soluciones tecnológicas."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btnContactar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Contactar al desarrollador"
+            android:textAllCaps="false"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="vrtecnologias.soporte@gmail.com"
+            android:textSize="14sp"
+            android:textColor="#666666"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="© 2026 VR Tecnologías. Todos los derechos reservados."
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:gravity="center"/>
+
+    </LinearLayout>
+</ScrollView>

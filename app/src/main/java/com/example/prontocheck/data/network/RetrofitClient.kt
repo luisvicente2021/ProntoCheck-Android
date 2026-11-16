@@ -23,12 +23,18 @@ object RetrofitClient {
 
         val logging = HttpLoggingInterceptor().apply {
 
-            // Lo mantenemos en BODY mientras estamos desarrollando
-            level = HttpLoggingInterceptor.Level.BODY
+            val logging = HttpLoggingInterceptor().apply {
+                level = if (BuildConfig.DEBUG) {
+                    HttpLoggingInterceptor.Level.BASIC
+                } else {
+                    HttpLoggingInterceptor.Level.NONE
+                }
 
-            // Ocultamos valores sensibles en Logcat
-            redactHeader("Authorization")
-            redactHeader("apikey")
+                // Ocultar cabeceras sensibles
+                redactHeader("Authorization")
+                redactHeader("apikey")
+            }
+
         }
 
         OkHttpClient.Builder()
