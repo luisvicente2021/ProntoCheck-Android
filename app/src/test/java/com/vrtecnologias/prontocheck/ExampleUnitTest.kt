@@ -1,15 +1,21 @@
 package com.vrtecnologias.prontocheck
 
+import com.vrtecnologias.prontocheck.BuildConfig
 import org.junit.Test
-
 import org.junit.Assert.*
 
-/**
- * Example local unit test, which will execute on the development machine (host).
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
 class ExampleUnitTest {
+
+    @Test
+    fun verifySupabaseConfig() {
+        // Verifica que las constantes no estén vacías
+        // Si el paquete cambió mal, esto no compilará o dará error
+        assertFalse("La URL de Supabase está vacía", BuildConfig.SUPABASE_URL.isEmpty())
+        assertFalse("La KEY de Supabase está vacía", BuildConfig.SUPABASE_KEY.isEmpty())
+
+        //   println("URL detectada: ${BuildConfig.SUPABASE_URL}")
+    }
+
     @Test
     fun addition_isCorrect() {
         assertEquals(4, 2 + 2)
