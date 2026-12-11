@@ -74,7 +74,7 @@ en un ViewModel. El ejemplo actual es `GetReporteUseCase`.
 ## Modulos principales
 
 ```text
-com.example.prontocheck
+com.vrtecnologias.prontocheck
   data
     di                 -> AppDependencies, contenedor manual de dependencias
     ml                 -> FaceNet / TensorFlow Lite

@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.prontocheck"
+    namespace = "com.vrtecnologias.prontocheck"
     compileSdk = 36
 
     // Cargar local.properties
@@ -18,7 +18,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.prontocheck"
+        applicationId = "com.vrtecnologias.prontocheck"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
